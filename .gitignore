@@ -1,0 +1,9 @@
+*.json
+*.xlsx
+*.csv
+/auth/*
+/env
+/__pycache__
+/desypher_image_output
+/product_find_output
+.env
